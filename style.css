@@ -1,0 +1,183 @@
+/* --- Global Body Adjustments --- */
+body {
+    text-align: center;
+    font-family: 'Happy Monkey', cursive, system-ui;
+    color: #ffffff;
+    background-image: url("img/backgrond.jpg");
+    background-size: cover;
+    background-position: start; /* Changed from right to center for mobile */
+    margin: 0;
+    padding: 20px; /* Adds a "safety zone" so text doesn't touch screen edges */
+    box-sizing: border-box;
+}
+
+/* --- Images & Gift Sections --- */
+#vena {
+    width: 80%;           /* Uses 80% of the screen width on mobile */
+    max-width: 300px;     /* But never gets bigger than 300px on desktop */
+    border-radius: 50%;
+    border: 5px solid #ffffff; /* Slightly thinner border for smaller screens */
+    margin-bottom: 10px;
+}
+
+.gift-image, #gift-reveal {
+    width: 90%;           /* Almost fills the screen width on phones */
+    max-width: 400px;     /* Stays at 400px on laptops/desktops */
+    height: auto;         /* Allows height to scale proportionally */
+    aspect-ratio: 1 / 1;  /* Keeps it a perfect square */
+    border-radius: 20px;
+    border: 5px solid #ffffff;
+    margin: 20px auto;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Adjust the margin for the final reveal image */
+#gift-reveal {
+    margin: 50px auto; 
+}
+
+/* --- Typography --- */
+h1 {
+    font-size: 1.8rem;    /* 'rem' units scale better than 'px' */
+}
+
+h2 {
+    font-size: 1.4rem;
+}
+
+/* --- Buttons --- */
+#reveal-button, .button {
+    width: 80%;
+    max-width: 250px;
+    padding: 15px;
+    font-size: 1.1rem;
+}
+
+#Age {
+    background-color: #5db2ea;
+    border-radius : 5px;
+    margin: 25px 0 10px 0;
+    padding: 10px 20px;
+    border: 0px solid ;
+}
+
+#wish {
+    background-color: #5db2ea;
+    border-radius: 5px;
+    margin-top: 0;
+    padding: 5px 10px;
+    border: 0px solid;
+}
+
+#header {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;     
+}
+
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-hint {
+    margin-top: 10px;
+}
+
+.gift-tittle {
+    margin-bottom: 0px;
+}
+
+.gift-image {
+    width: 400px;
+    height: 400px;
+    border-radius: 20px;
+    border: 7px solid #ffffff;
+    background-image: url("img/Gift 1.jpg");
+    background-size: cover;
+    background-position: left;
+    margin: 20px auto;
+}
+
+#gift1:hover {
+    background-image: url(img/1.1.gif);
+    transition: ease-in-out 0.5s;
+}
+
+#gift2:hover {
+    background-image: url(img/1.2.gif);
+    transition: ease-in-out 0.5s;
+}
+
+#gift3:hover {
+    background-image: url(img/Not\ Yet\ No\ GIF.gif);
+    transition: ease-in-out 0.5s;
+}
+
+.button {
+    margin-top: 50px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    color: rgb(20, 148, 194);
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+#reveal-button:hover {
+    opacity: 100%;
+    background-color: #be2222;
+    color: #ffffff;
+    transition: ease-in-out 0.3s;
+}
+
+#reveal-button {
+    opacity: 20%;
+    margin-top: 50px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    color: rgb(20, 148, 194);
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+#gift-reveal {
+    width: 400px;
+    height: 400px;
+    border-radius: 20px;
+    border: 7px solid #ffffff;
+    background-image: url("img/Gift 1.jpg");
+    background-size: cover;
+    background-position: center;
+    margin: 150px auto;
+}
+
+#gift-reveal {
+    /* ... your existing code ... */
+    animation: popIn 0.8s ease-out;
+}
+
+@keyframes popIn {
+    0% { transform: scale(0.5); opacity: 0; }
+    70% { transform: scale(1.1); }
+    100% { transform: scale(1); opacity: 1; }
+} 
+
+.footer {
+    margin-top: 50px;
+    font-size: 0.9rem;
+    color: #ffffff;
+}

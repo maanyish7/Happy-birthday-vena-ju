@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&display=swap" rel="stylesheet">
+    <title>Gift Reveal!</title>
+</head>
+<body>
+    <img src="img/Final gift.jpg" alt="Gift Image" id="gift-reveal">
+  
+    
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <script>
+        const revealButton = document.getElementById('gift-reveal');
+
+        revealButton.addEventListener('click', function(e) {
+            // This stops the page from jumping immediately to the next link
+            // so the user can actually see the confetti for a split second!
+            confetti({
+                particleCount: 150,
+                spread: 100,
+                origin: { y: 0.6 },
+                colors: ['#5db2ea', '#ffffff', '#be2222']
+            });
+        });
+    </script>
+</body>
+</html>
